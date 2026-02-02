@@ -1,0 +1,23 @@
+#calc{
+  border:2px solid rgb(223, 233, 235);
+  border-radius: 5px;
+  width:200px;
+}
+
+#display{
+  /* padding:10px 0; */
+  margin:10px;
+  width:85%;
+  font-size: 25px;
+}
+.btn{
+  display:flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn1{
+  width:45px;
+  height:45px;
+  margin: 10px;
+}
